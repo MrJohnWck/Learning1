@@ -77,6 +77,6 @@ for(int k=1;;k++){
         std::cout<<"The smallest number with over 500 divisors is: "<<triangle;
         return 0;
         }
-    }
+    } 
 }
 
