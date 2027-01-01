@@ -1,4 +1,4 @@
-/*Problem 16 of project euler.*/
+/*Problem 17 of project euler.*/
 
 
 #include <iostream>
